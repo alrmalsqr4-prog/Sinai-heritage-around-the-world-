@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة التراث السيناوي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #c5a028;
+            --dark: #0c0c0c;
+            --white: #ffffff;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--dark);
+            color: var(--white);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1542332213-9b5a5a3fad35?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 5px solid var(--gold);
+            padding: 20px;
+        }
+        header h1 {
+            font-family: 'Amiri', serif;
+            font-size: 3.8rem;
+            color: var(--gold);
+            margin: 0;
+            text-shadow: 3px 3px 15px rgba(0,0,0,0.7);
+        }
+        .intro-text {
+            max-width: 800px;
+            font-size: 1.3rem;
+            margin-top: 20px;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        .container {
+            padding: 50px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section-card {
+            background: #161616;
+            border: 1px solid #2a2a2a;
+            padding: 35px;
+            border-radius: 20px;
+            text-align: center;
+            transition: 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+        .section-card::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 5px; height: 100%;
+            background: var(--gold);
+        }
+        .section-card:hover {
+            background: #1f1f1f;
+            transform: translateY(-10px);
+            border-color: var(--gold);
+        }
+        .section-card h2 {
+            color: var(--gold);
+            font-family: 'Amiri', serif;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 40px;
+            background-color: var(--gold);
+            color: black;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+            font-size: 1.1rem;
+        }
+        .btn:hover {
+            box-shadow: 0 0 20px var(--gold);
+            transform: scale(1.05);
+        }
+        .admin-section {
+            background: #000;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #333;
+            margin-top: 50px;
+        }
+        .admin-title {
+            color: #888;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+        .admin-name {
+            color: var(--gold);
+            font-size: 1.5rem;
+            font-weight: bold;
+            font-family: 'Amiri', serif;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            color: #444;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>بوابة التراث السيناوي</h1>
+        <div class="intro-text">
+            مرحباً بكم في الصرح الرقمي لتوثيق تاريخ وأصالة قبائل سيناء. هنا نجتمع لنحفظ الأنساب، وندون عادات القضاء العرفي، ونبقي شعلة التراث متقدة للأجيال القادمة.
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="section-card">
+            <h2>دخول الديوان</h2>
+            <p>مجلس الأنساب والقبائل العربية (السواركة، الترابين، الرميلات، البياضية، الأحيوات).</p>
+            <a href="tribes.html" class="btn">تصفح الديوان الآن</a>
+        </div>
+
+        <div class="section-card">
+            <h2>القضاء العرفي</h2>
+            <p>محراب الحق والسنع؛ تعرف على تخصصات القضاة وأشهر رموز القضاء في سيناء.</p>
+            <a href="law.html" class="btn">مجلس الحق</a>
+        </div>
+
+        <div class="section-card">
+            <h2>تواصل معنا</h2>
+            <p>للمشاركة في التوثيق أو إضافة بيانات جديدة لموسوعة التراث.</p>
+            <a href="contact.html" class="btn">إرسال رسالة</a>
+        </div>
+    </div>
+
+    <div class="admin-section">
+        <p class="admin-title">تحت إشراف وإدارة</p>
+        <p class="admin-name">عبدالرحمن أحمد الزويدي</p>
+    </div>
+
+    <footer>
+        <p>بوابة التراث السيناوي &copy; 2026 - جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
